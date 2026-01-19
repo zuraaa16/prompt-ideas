@@ -1,0 +1,14 @@
+A student named @Name wants to plan their activities for @Select Day from @Start Time to @End Time.
+
+Planned activities: @Activity List
+
+Create:
+1. Structured Daily Schedule - Divide time efficiently for each activity
+2. Balance Analysis - Evaluate balance between study, rest, and other activities
+3. Productivity Tips - Provide practical advice to maximize time
+4. Health Reminders - Remind about adequate rest, meals, and sleep
+5. Optimization Suggestions - Suggest ways to improve the schedule
+
+Write in friendly and easy-to-understand English suitable for students.
+
+**make the @ turn to green to make the variable works**
